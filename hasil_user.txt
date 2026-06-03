@@ -1,0 +1,24 @@
+Nama: Rinesa
+Usia: 20
+Jenis Kelamin: Perempuan
+Interest Code: RIA
+Skor:
+  R: 4
+  I: 4
+  A: 4
+  S: 3
+  E: 4
+  C: 3
+
+Rekomendasi Jurusan:
+- Teknik Sipil
+- Arsitektur
+- Teknik Mesin
+
+Rekomendasi Karier:
+- Arsitek
+- Teknisi Kreatif
+- Desainer Produk Industri
+
+Pesan: Halo Rinesa, hasil kamu adalah RIA.
+Waktu: 2025-05-21T09:49:00.032075

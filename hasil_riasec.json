@@ -1,0 +1,36 @@
+{
+    "scores": {
+        "R": 3,
+        "I": 4,
+        "A": 3,
+        "S": 3,
+        "E": 4,
+        "C": 5
+    },
+    "interest_code": "CIE",
+    "rekomendasi": {
+        "jurusan": [
+            "Administrasi Perkantoran",
+            "Akuntansi",
+            "Biologi",
+            "Bisnis",
+            "Kedokteran",
+            "Kimia",
+            "Manajemen",
+            "Pemasaran",
+            "Sistem Informasi"
+        ],
+        "karier": [
+            "Administrasi",
+            "Akuntan",
+            "Analis Data",
+            "Dokter",
+            "Ilmuwan",
+            "Manajer",
+            "Peneliti",
+            "Pengusaha",
+            "Sales"
+        ]
+    },
+    "timestamp": "2026-06-03T20:00:49.245753"
+}
